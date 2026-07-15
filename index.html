@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Website Demo</title>
+    <meta
+      name="description"
+      content="簡潔的個人網站 demo，可直接部署到 Cloudflare Pages。"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero card">
+        <p class="eyebrow">PERSONAL WEBSITE DEMO</p>
+        <h1>你好，我是你的名字</h1>
+        <p class="subtitle">
+          這是一個用來 demo 的個人網站首頁：簡介、作品、聯絡方式，一頁就夠。
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">查看作品</a>
+          <a class="btn secondary" href="#contact">聯絡我</a>
+        </div>
+      </section>
+
+      <section class="grid two-col">
+        <article class="card">
+          <h2>關於我</h2>
+          <p>
+            這裡可以放你的自我介紹、專長、背景，或一句比較有記憶點的個人定位。
+          </p>
+        </article>
+        <article class="card">
+          <h2>我能做什麼</h2>
+          <ul class="clean-list">
+            <li>產品 / 專案展示</li>
+            <li>個人介紹 landing page</li>
+            <li>作為履歷或名片頁入口</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="projects" class="card">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">FEATURED WORK</p>
+            <h2>作品展示</h2>
+          </div>
+        </div>
+        <div class="project-grid">
+          <article class="project-item">
+            <h3>Project One</h3>
+            <p>放一個你想展示的網站、產品或 side project。</p>
+            <a href="#">查看詳情</a>
+          </article>
+          <article class="project-item">
+            <h3>Project Two</h3>
+            <p>可以替換成 GitHub repo、作品集頁面或產品 demo。</p>
+            <a href="#">查看詳情</a>
+          </article>
+          <article class="project-item">
+            <h3>Project Three</h3>
+            <p>也可以放服務介紹、案例研究或內容作品。</p>
+            <a href="#">查看詳情</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="card contact">
+        <p class="eyebrow">CONTACT</p>
+        <h2>聯絡我</h2>
+        <p>email@example.com</p>
+        <p>@yourhandle</p>
+      </section>
+    </main>
+  </body>
+</html>
