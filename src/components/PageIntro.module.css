@@ -1,0 +1,8 @@
+.intro { position: relative; overflow: hidden; padding: 112px 0 92px; background: var(--cream); border-bottom: 1px solid var(--line); }
+.intro h1 { max-width: 910px; margin-bottom: 25px; font-size: clamp(3.2rem, 8vw, 7.5rem); }
+.intro p:not(:first-child) { max-width: 650px; font-size: 1.15rem; }
+.sun { position: absolute; right: 8vw; bottom: -70px; width: 190px; aspect-ratio: 1; border: 2px solid var(--coral); border-radius: 50%; opacity: .65; }
+.sun::before, .sun::after { content: ''; position: absolute; background: var(--coral); }
+.sun::before { width: 280px; height: 2px; top: 50%; left: -45px; }
+.sun::after { width: 2px; height: 280px; top: -45px; left: 50%; }
+@media (max-width: 720px) { .intro { padding: 76px 0 66px; } .intro h1 { font-size: clamp(3rem, 15vw, 5rem); } .sun { opacity: .2; } }

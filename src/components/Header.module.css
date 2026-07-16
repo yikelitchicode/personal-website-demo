@@ -1,0 +1,22 @@
+.header { position: relative; z-index: 30; background: rgba(255,241,242,.9); border-bottom: 1px solid var(--line); backdrop-filter: blur(14px); }
+.top { width: var(--container); min-height: 100px; margin: auto; display: flex; justify-content: center; align-items: center; }
+.logo { display: grid; grid-template-columns: 42px auto; column-gap: 10px; align-items: center; color: var(--ink); font-family: var(--display); font-size: 1.25rem; font-weight: 700; text-decoration: none; }
+.logoMark { grid-row: span 2; width: 42px; aspect-ratio: 1; display: grid; place-items: center; color: white; background: var(--rose); border-radius: 50% 45% 55% 45%; transform: rotate(-7deg); }
+.logo small { color: var(--muted); font-family: var(--body); font-size: .62rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.nav { min-height: 51px; display: flex; align-items: center; justify-content: center; gap: 44px; border-top: 1px solid var(--line); }
+.nav a { position: relative; color: var(--muted); font-size: .86rem; font-weight: 700; text-decoration: none; }
+.nav a::after { content: ''; position: absolute; left: 50%; bottom: -9px; width: 5px; height: 5px; border-radius: 50%; background: var(--rose); opacity: 0; transform: translateX(-50%); }
+.nav a:hover, .nav .active { color: var(--ink); }
+.nav .active::after { opacity: 1; }
+.menuButton { display: none; width: 44px; height: 44px; border: 1px solid var(--ink); border-radius: 4px; background: transparent; cursor: pointer; }
+@media (max-width: 720px) {
+  .header { position: sticky; top: 0; }
+  .top { min-height: 76px; justify-content: space-between; }
+  .logo { font-size: 1.05rem; }
+  .logoMark { width: 38px; }
+  .menuButton { display: grid; place-items: center; }
+  .nav { position: fixed; inset: 77px 0 0; min-height: 0; padding: 54px 28px; display: flex; flex-direction: column; justify-content: flex-start; gap: 26px; background: var(--paper); opacity: 0; visibility: hidden; transform: translateY(-16px); transition: .25s ease; }
+  .nav.open { opacity: 1; visibility: visible; transform: none; }
+  .nav a { font-family: var(--display); font-size: 2rem; }
+  .nav a::after { left: -18px; bottom: 50%; }
+}

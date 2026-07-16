@@ -1,0 +1,31 @@
+.gallery { background: var(--paper); }
+.filters { margin-bottom: 48px; display: flex; flex-wrap: wrap; gap: 8px; }
+.filters button { min-height: 42px; padding: 0 18px; color: var(--muted); background: transparent; border: 1px solid var(--line); border-radius: 99px; font-size: .85rem; font-weight: 700; cursor: pointer; transition: .2s; }
+.filters button:hover, .filters .active { color: white; background: var(--rose); border-color: var(--rose); }
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 70px 34px; }
+.card:nth-child(even) { margin-top: 72px; }
+.card > button { width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+.imageWrap { position: relative; overflow: hidden; aspect-ratio: 4 / 3; padding: 16px; }
+.imageWrap img { width: 100%; height: 100%; object-fit: cover; transition: transform .55s, filter .3s; }
+.imageWrap span { position: absolute; right: 28px; bottom: 28px; padding: 8px 12px; display: flex; align-items: center; gap: 6px; color: white; background: var(--ink); border-radius: 3px; font-size: .75rem; font-weight: 700; opacity: 0; transform: translateY(8px); transition: .25s; }
+.card:hover .imageWrap img { transform: scale(1.035); }
+.card:hover .imageWrap span { opacity: 1; transform: none; }
+.meta { padding-top: 18px; display: flex; justify-content: space-between; gap: 20px; }
+.meta p { margin-bottom: 5px; color: var(--rose-dark); font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; }
+.meta h2 { margin-bottom: 8px; font-size: 2rem; }
+.meta span { display: block; max-width: 480px; color: var(--muted); font-size: .92rem; }
+.meta > svg { flex: none; color: var(--rose); }
+.lightbox { position: fixed; inset: 0; z-index: 100; padding: 50px; display: grid; place-items: center; background: rgba(28,18,21,.92); backdrop-filter: blur(8px); animation: appear .2s ease; }
+@keyframes appear { from { opacity: 0; } }
+.lightboxInner { max-width: 1000px; max-height: 88vh; }
+.lightboxInner img { max-height: 76vh; width: auto; object-fit: contain; }
+.lightboxInner div { padding-top: 14px; display: flex; justify-content: space-between; color: white; }
+.lightboxInner span { color: #fbcbd3; font-size: .84rem; }
+.close { position: absolute; top: 22px; right: 22px; width: 46px; height: 46px; display: grid; place-items: center; color: white; background: transparent; border: 1px solid rgba(255,255,255,.4); border-radius: 50%; cursor: pointer; }
+@media (max-width: 720px) {
+  .grid { grid-template-columns: 1fr; gap: 50px; }
+  .card:nth-child(even) { margin-top: 0; }
+  .imageWrap span { opacity: 1; transform: none; }
+  .lightbox { padding: 20px; }
+  .lightboxInner div { flex-direction: column; }
+}

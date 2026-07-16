@@ -1,0 +1,7 @@
+.footer { padding: 25px 0; color: white; background: var(--ink); }
+.inner { width: var(--container); margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; font-size: .84rem; }
+.socials { display: flex; align-items: center; gap: 14px; }
+.socials a { width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; transition: color .2s, transform .2s; }
+.socials a:hover { color: var(--coral); transform: translateY(-2px); }
+.socials svg { width: 17px; }
+@media (max-width: 540px) { .inner { flex-direction: column; text-align: center; gap: 10px; } }

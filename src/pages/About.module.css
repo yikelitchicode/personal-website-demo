@@ -1,0 +1,28 @@
+.profile { background: var(--paper); }
+.profileGrid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 9vw; align-items: center; }
+.portrait { position: relative; padding: 18px; background: var(--coral); transform: rotate(-1.5deg); }
+.portrait img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; filter: saturate(.78); }
+.portrait span { position: absolute; right: -32px; bottom: 35px; padding: 13px 17px; color: white; background: var(--rose); font-size: .78rem; font-weight: 700; line-height: 1.4; transform: rotate(4deg); }
+.bio h2 { margin-bottom: 25px; font-size: clamp(2.5rem, 5vw, 4.5rem); }
+.bio p { font-size: 1.05rem; }
+.bio .button { margin-top: 12px; }
+.values { color: white; background: var(--ink); }
+.values .eyebrow { color: var(--coral); }
+.valueGrid { margin-top: 55px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+.value { padding-top: 25px; border-top: 1px solid rgba(255,255,255,.25); }
+.value svg { color: var(--coral); width: 28px; }
+.value h3 { margin: 24px 0 10px; font-size: 1.65rem; }
+.value p { color: #d7cbd0; }
+.experience { background: var(--cream); }
+.role { display: grid; grid-template-columns: 150px 1fr 1.5fr; gap: 35px; padding: 32px 0; align-items: baseline; border-top: 1px solid var(--line); }
+.role:last-child { border-bottom: 1px solid var(--line); }
+.role span { color: var(--rose-dark); font-size: .78rem; font-weight: 700; }
+.role h3 { margin: 0; font-size: 1.45rem; }
+.role p { margin: 0; }
+@media (max-width: 760px) {
+  .profileGrid { grid-template-columns: 1fr; gap: 70px; }
+  .portrait { max-width: calc(100% - 20px); }
+  .portrait span { right: -18px; }
+  .valueGrid { grid-template-columns: 1fr; gap: 36px; }
+  .role { grid-template-columns: 1fr; gap: 6px; }
+}
