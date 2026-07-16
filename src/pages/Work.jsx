@@ -5,7 +5,7 @@ import Reveal from '../components/Reveal'
 import styles from './Work.module.css'
 
 const projects = [
-  { id: 1, title: '很高興，在共創明Teen遇見你們', category: '共創明Teen', year: '2026', summary: '寫給繼聰和一迅的一篇小記：謝謝你們讓這段同行的旅程，有了更多真誠的對話和新的可能。', image: 'https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=1400&q=85', accent: '#ffd0d8' },
+  { id: 1, title: '很高興，在共創明Teen遇見你們', category: '共創明Teen', year: '2026', summary: '寫給繼聰和一迅的一篇小記：謝謝你們讓這段同行的旅程，有了更多真誠的對話和新的可能。', image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/HK_CWB_%E9%A6%99%E6%B8%AF%E4%B8%AD%E5%A4%AE%E5%9C%96%E6%9B%B8%E9%A4%A8_HKCL_%E8%81%AF%E6%A0%A1%E7%A7%91%E5%AD%B8%E5%B1%95%E8%A6%BD_Joint_School_Science_Exhibition_%E4%BC%8A%E5%88%A9%E6%B2%99%E4%BC%AF%E4%B8%AD%E5%AD%B8%E8%88%8A%E7%94%9F%E6%9C%83%E4%B8%AD%E5%AD%B8_Queen_Elizabeth_School_Old_Students%27_Association_Secondary_School_QESOSASS.JPG/1280px-thumbnail.jpg', accent: '#ffd0d8' },
   { id: 2, title: '把大問題拆成可以開始的小任務', category: '程式開發', year: '2026', summary: '面對陌生技術時，我如何釐清需求、建立最小測試，再一步一步找出可行方向。', image: 'https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1400&q=85', accent: '#ffe0c3' },
   { id: 3, title: '教學之前，先學會好好聆聽', category: '共創明Teen', year: '2026', summary: '陪伴不是急著給答案，而是一起看清問題。這是我在交流中重新學到的一件事。', image: 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1400&q=85', accent: '#dff2e9' },
   { id: 4, title: '一個實用的 Debug 思考框架', category: '程式開發', year: '2026', summary: '從重現問題、縮小範圍到驗證假設，整理一套讓除錯過程更冷靜、更有效率的方法。', image: 'https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1400&q=85', accent: '#eadbff' },

@@ -12,7 +12,7 @@ const chapters = [
 ]
 
 const work = [
-  { title: '在共創明Teen遇見繼聰與一迅', type: '共創明Teen · 成長紀錄', image: 'https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=1200&q=85', color: '#ffd1d9' },
+  { title: '在共創明Teen遇見繼聰與一迅', type: '共創明Teen · 成長紀錄', image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/HK_CWB_%E9%A6%99%E6%B8%AF%E4%B8%AD%E5%A4%AE%E5%9C%96%E6%9B%B8%E9%A4%A8_HKCL_%E8%81%AF%E6%A0%A1%E7%A7%91%E5%AD%B8%E5%B1%95%E8%A6%BD_Joint_School_Science_Exhibition_%E4%BC%8A%E5%88%A9%E6%B2%99%E4%BC%AF%E4%B8%AD%E5%AD%B8%E8%88%8A%E7%94%9F%E6%9C%83%E4%B8%AD%E5%AD%B8_Queen_Elizabeth_School_Old_Students%27_Association_Secondary_School_QESOSASS.JPG/1280px-thumbnail.jpg', color: '#ffd1d9' },
   { title: 'Programmer 的學習方法：由問題開始', type: '程式開發 · 學習筆記', image: 'https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&q=85', color: '#ffe2c7' },
 ]
 
